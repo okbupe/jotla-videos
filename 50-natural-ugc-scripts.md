@@ -41,7 +41,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 1. The school-gate question
 **Format:** Direct-to-camera | **Length:** 25–30s  
-**Hook (first 3 seconds):** “If you're a SEND parent, does pickup ever leave you with more questions than answers?”
+**Hook (first 3 seconds):** “SEND parents, does pickup ever leave you with more questions than answers?”
 
 “‘How was their day?’ And you want to give a proper answer, but sometimes you’ve got about three seconds before everyone’s heading home. Then later you remember something else. A little thing that happened in the morning, or something the teacher mentioned. Jotla is an app where you can keep dated notes about the day, so you can look back rather than trying to remember it all at once.”
 
@@ -49,7 +49,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 2. The detail you remember at bedtime
 **Format:** Quiet evening thought | **Length:** 20–25s  
-**Hook (first 3 seconds):** “If you're parenting an autistic child, do the important details only come back to you at bedtime?”
+**Hook (first 3 seconds):** “Being a parent to an autistic child can mean remembering a hundred little details…”
 
 “You get to the end of the day, everything’s quiet, and suddenly you remember the thing you meant to write down. It might be something that went well, something that was difficult, or a small change you’ve noticed. Having somewhere to put a quick note can be useful. Jotla lets you record those day-to-day observations with a date attached.”
 
@@ -57,7 +57,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 3. Not every note has to be a big incident
 **Format:** Reassuring observation | **Length:** 25s  
-**Hook (first 3 seconds):** “SEND parents: do you ever feel like the record only captures the difficult days?”
+**Hook (first 3 seconds):** “One thing about raising a child with SEND: the difficult days aren't the whole story.”
 
 “Sometimes the thing you want to remember is that they tried a new food. Or got through something that usually feels difficult. Or said a new word. Those moments count too. If you’re keeping notes about your child’s days, it can be helpful to make room for the good bits as well as the hard bits. Jotla has a place to record wins and everyday moments.”
 
@@ -65,7 +65,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 4. “I can’t remember when that started”
 **Format:** Direct-to-camera | **Length:** 25–30s  
-**Hook (first 3 seconds):** “If your child is autistic or has ADHD, have you ever struggled to remember when a change first started?”
+**Hook (first 3 seconds):** “Autism or ADHD: have you ever struggled to remember when a change first started?”
 
 “Was it last week? A few weeks ago? Was it happening every day, or just now and then? When you’re busy looking after a family, dates can blur together. A dated note gives you something more useful to look back at than a guess. Jotla is designed for keeping those everyday notes in one place.”
 
@@ -73,7 +73,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 5. The good day deserves a note
 **Format:** Small positive moment | **Length:** 20–25s  
-**Hook (first 3 seconds):** “Parents of autistic children, do you remember to record the little wins as well as the hard days?”
+**Hook (first 3 seconds):** “A little win with your autistic child might look tiny to everyone else…”
 
 “Not because you need to turn every moment into paperwork. Just because the lovely little things can be easy to forget as well. A new phrase. A game they wanted to play again. Something they managed in their own time. Jotla includes a Wins area where you can keep a note of those moments.”
 
@@ -81,7 +81,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 6. One line is enough
 **Format:** Practical tip | **Length:** 20s  
-**Hook (first 3 seconds):** “If you're a SEND parent, here's your reminder: a useful note can be just one line.”
+**Hook (first 3 seconds):** “SEND parent reminder: a useful note can be just one line.”
 
 “If something happens and you want to remember it, one line can be enough to start: what happened, roughly when, and anything you think matters. You can add more detail if you need to. The point is to make it manageable, not give yourself another massive task. Jotla lets you make quick notes and keep them dated.”
 
@@ -89,7 +89,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 7. The meeting is next week
 **Format:** Preparation moment | **Length:** 30s  
-**Hook (first 3 seconds):** “If your child's EHCP or school review is coming up, are you trying to remember the last six weeks?”
+**Hook (first 3 seconds):** “The EHCP review is next week. Have you got six weeks of details in your head?”
 
 “You might remember the big things, but what about the smaller pattern? The days that were harder. The things that helped. The changes you noticed at home. Looking back at dated notes can help you organise what you want to say. Jotla gives you one place to keep those observations. It won’t speak for you, but it can help you prepare.”
 
@@ -97,7 +97,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 8. Home and school can look different
 **Format:** Thoughtful explainer | **Length:** 30s  
-**Hook (first 3 seconds):** “If your child has SEND, have you noticed how different home and school reports can sound?”
+**Hook (first 3 seconds):** “Home and school can describe very different days for a child with SEND.”
 
 “And both parts of the picture matter. If you’re trying to explain what you’re noticing, it can help to keep your own observations separate and dated. Not to prove someone wrong. Just to make sure the details don’t get lost. Jotla can be used to record day-to-day notes, including school feedback and what you notice at home.”
 
@@ -105,7 +105,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 9. The phone call from school
 **Format:** Everyday scene | **Length:** 25–30s  
-**Hook (first 3 seconds):** “If school has called about your SEND child, do you sometimes forget the details of the conversation afterwards?”
+**Hook (first 3 seconds):** “That phone call from school about your SEND child… do you remember every detail afterwards?”
 
 “What exactly did they say? What had happened beforehand? What did you agree to follow up? If it’s useful, make a short note as soon as you can, while the details are fresh. Jotla is one option for keeping dated notes together, rather than having bits scattered across different places.”
 
@@ -113,7 +113,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 10. The notes app situation
 **Format:** Light humour | **Length:** 25s  
-**Hook (first 3 seconds):** “SEND parents, how many important school notes are buried in your phone's notes app?”
+**Hook (first 3 seconds):** “My imaginary SEND-parent phone has 47 notes, and none are where I need them.”
 
 “Shopping list. Password hint. Something the teacher said. A reminder from three Tuesdays ago. And now you’re scrolling through all of it trying to find one sentence. If you want a space specifically for notes about your child’s day, Jotla is built around that kind of record-keeping.”
 
@@ -121,7 +121,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 11. What helped today?
 **Format:** Reflective question | **Length:** 20–25s  
-**Hook (first 3 seconds):** “If you're raising a child with additional needs, do you record what helped, not just what went wrong?”
+**Hook (first 3 seconds):** “Raising a child with additional needs? Try recording what helped, not just what went wrong.”
 
 “Was it a quieter space? More time? Knowing what was coming next? A familiar routine? Those details can be useful to remember too. A short note about what seemed to help gives you something concrete to look back on. Jotla can keep those observations alongside the rest of the day’s notes.”
 
@@ -129,7 +129,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 12. The Sunday-night memory test
 **Format:** Conversational | **Length:** 25s  
-**Hook (first 3 seconds):** “SEND parents, are you trying to piece the whole week together on Sunday night?”
+**Hook (first 3 seconds):** “Sunday night, SEND parents: are you piecing the whole week together from memory?”
 
 “You’re thinking about Monday, sorting everything out, and suddenly you’re trying to remember what happened on Wednesday. If you jot things down as they happen, you don’t have to reconstruct the whole week from memory. Jotla keeps notes with dates, so you can go back through them.”
 
@@ -137,7 +137,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 13. The school bag comes home
 **Format:** Scene-led | **Length:** 25s  
-**Hook (first 3 seconds):** “If your autistic child comes home with a full lunchbox, do you make a note or just wonder what happened?”
+**Hook (first 3 seconds):** “Autistic child comes home with a full lunchbox? That might be worth noting.”
 
 “That might be worth a note. Not a conclusion, not a label. Just what you noticed today. Was it unusual? Has it happened before? Is there anything you want to ask about? Keeping a simple record can help you spot what you want to discuss. Jotla has notes for everyday things like eating and school feedback.”
 
@@ -145,7 +145,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 14. A change in sleep
 **Format:** Practical observation | **Length:** 25–30s  
-**Hook (first 3 seconds):** “If sleep is a challenge for your child with SEND, do you find it hard to remember the details?”
+**Hook (first 3 seconds):** “When sleep is difficult for a child with SEND, the details can blur together.”
 
 “Was it taking longer to settle? Were they awake in the night? Was the next day different? You don’t have to analyse it all in the moment. Sometimes it’s enough to record what you noticed and when. Jotla includes a sleep area for keeping those notes together.”
 
@@ -153,7 +153,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 15. The new word
 **Format:** Gentle positive moment | **Length:** 20s  
-**Hook (first 3 seconds):** “Parents of autistic children: do you ever want to remember a new word or little communication win?”
+**Hook (first 3 seconds):** “A new word, a new phrase, a little communication win. Parents of autistic children know.”
 
 “And you think, I must remember that. The way they said it, what was happening, what made them laugh. These little details can mean a lot to a family. If you want to keep track of new words or other moments, Jotla gives you a place to make a dated note.”
 
@@ -161,7 +161,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 16. Before you send that message
 **Format:** Practical tip | **Length:** 25s  
-**Hook (first 3 seconds):** “If you're emailing school about your child's SEND support, do you write down what you actually want to ask?”
+**Hook (first 3 seconds):** “Writing to school about SEND support? Pause and get your question clear first.”
 
 “It’s easy to start with one concern and end up sending a message that’s hard to follow. Try noting the date, what you observed, and the question you need answered. Keep it factual and clear. Jotla can help you keep your observations in one place, ready for when you want to refer back to them.”
 
@@ -169,7 +169,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 17. The pattern, not one day
 **Format:** Direct-to-camera | **Length:** 30s  
-**Hook (first 3 seconds):** “If your child has SEND, how do you tell whether something is a one-off or a repeating pattern?”
+**Hook (first 3 seconds):** “One difficult day doesn't always show the whole pattern for a child with SEND.”
 
 “Maybe there’s a pattern around a particular day, change in routine, or time of year. Or maybe there isn’t. You can’t know if you haven’t got the details. Dated notes can help you look back and see what you actually recorded. Jotla includes a month view for reviewing entries over time.”
 
@@ -185,7 +185,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 19. What happened before?
 **Format:** Question-led | **Length:** 25s  
-**Hook (first 3 seconds):** “If your autistic child has a difficult moment, have you thought about what happened just before it?”
+**Hook (first 3 seconds):** “When an autistic child has a difficult moment, what happened just before it?”
 
 “Was there a change of plan? A noisy room? A long wait? Or was it one of those days where nothing obvious stood out? Recording what you noticed, without jumping to conclusions, can make it easier to think it through later. Jotla gives you a place to keep those day-to-day notes.”
 
@@ -193,7 +193,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 20. The handover between adults
 **Format:** Two-person conversation | **Length:** 30s  
-**Hook (first 3 seconds):** “If you're co-parenting or sharing care for a child with SEND, do important details ever get lost between adults?”
+**Hook (first 3 seconds):** “Sharing care of a child with SEND? Small details can get lost between adults.”
 
 “When more than one adult is involved, it’s easy for details to get crossed. A shared conversation is important, but a dated note can also help everyone remember what was observed. Jotla is a record-keeping app for keeping those notes together. Always check who can access an account before adding private information.”
 
@@ -203,7 +203,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 21. The car before going inside
 **Format:** One-take moment | **Length:** 20s  
-**Hook (first 3 seconds):** “SEND parents, do you ever sit in the car after pickup and replay the whole day?”
+**Hook (first 3 seconds):** “That minute in the car after pickup. SEND parents, you know the one.”
 
 “Sometimes you sit in the car for a minute and think through the day. If there’s one thing you want to remember, that’s a good time to make a quick note. It could be something that went well, or something you want to ask about tomorrow. Jotla is designed for quick, dated notes.”
 
@@ -211,7 +211,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 22. The coat-pocket note
 **Format:** Small scene | **Length:** 20–25s  
-**Hook (first 3 seconds):** “If you're a parent of a child with SEND, have you got notes in coat pockets, bags and everywhere else?”
+**Hook (first 3 seconds):** “Being a SEND parent can mean finding reminders in coat pockets, bags… everywhere.”
 
 “Which is a reminder that sometimes the things we mean to remember end up anywhere. A phone note can be easier to find later, especially if it has a date. Jotla keeps everyday records in one place, so you can look back when you need to.”
 
@@ -221,7 +221,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 23. What makes a useful note?
 **Format:** Mini explainer | **Length:** 30s  
-**Hook (first 3 seconds):** “If you're keeping records for your child's SEND support, here's a simple way to make a useful note.”
+**Hook (first 3 seconds):** “Keeping records for your child's SEND support? Here's a simple way to make a useful note.”
 
 “Try three things: what happened, when it happened, and anything around it that you think is relevant. Keep it factual. ‘Wouldn’t go into class’ is an observation. ‘Was being difficult’ is a judgement. The more clearly you write what you actually saw, the easier it is to understand later. Jotla can keep those dated notes together.”
 
@@ -229,7 +229,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 24. Facts and feelings can both matter
 **Format:** Gentle explainer | **Length:** 30s  
-**Hook (first 3 seconds):** “SEND parents: it's okay to record what happened and how it made you feel, separately.”
+**Hook (first 3 seconds):** “SEND parents, what happened and how it felt are two different things. Both can matter.”
 
 “Try to keep the two clear. ‘We waited 20 minutes’ is what happened. ‘I felt worried because we didn’t know what was happening’ is how it felt. Both can be worth remembering, but they’re not the same thing. Jotla can help you keep a record of the day in your own words.”
 
@@ -237,7 +237,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 25. A question for the next meeting
 **Format:** Direct-to-camera | **Length:** 25s  
-**Hook (first 3 seconds):** “If your child has an EHCP review coming up, you don't have to solve everything before the meeting.”
+**Hook (first 3 seconds):** “An EHCP review is coming up. You don't need to solve everything before the meeting.”
 
 “Sometimes the most useful preparation is a short list of questions. What have we noticed? What has changed? What would we like to understand? If you’ve kept dated notes, you can look back at them while you prepare. Jotla can help keep those observations together. The questions and decisions are still yours.”
 
@@ -245,7 +245,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 26. The difference between “often” and “every day”
 **Format:** Practical tip | **Length:** 25–30s  
-**Hook (first 3 seconds):** “If you're parenting a child with SEND, do you know the difference between 'often' and 'every day'?”
+**Hook (first 3 seconds):** “Parenting a child with SEND, do you know whether it was often or actually every day?”
 
 “When you’re tired, every difficult day can blur into the next. If you note each occasion, you may be able to describe the frequency more clearly later. And if it turns out it wasn’t every day, that’s useful to know too. Jotla can keep dated notes so you can check what you recorded.”
 
@@ -253,7 +253,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 27. Keep the little context
 **Format:** Mini explainer | **Length:** 25s  
-**Hook (first 3 seconds):** “If your autistic child has a difficult day, what happened around it can be useful context.”
+**Hook (first 3 seconds):** “For an autistic child, what happened around a difficult moment can be useful context.”
 
 “Was it after a change in routine? Had they slept badly? Was the room particularly busy? You won’t always know what mattered, and that’s okay. Just record what you observed rather than deciding what caused it. Jotla gives you a place to keep those notes.”
 
@@ -261,7 +261,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 28. School said “fine”
 **Format:** Balanced conversation | **Length:** 30s  
-**Hook (first 3 seconds):** “SEND parents, when school says 'fine', do you sometimes wish you knew a little more?”
+**Hook (first 3 seconds):** “When school says ‘fine’ about your child with SEND, what would you like to know?”
 
 “It might mean a genuinely good day. It might mean there wasn’t anything particular to report. If you need a clearer picture, it’s okay to ask a specific, open question: ‘What went well today?’ or ‘Was anything harder than usual?’ You can also keep your own observations at home. Jotla helps you keep those notes together.”
 
@@ -269,7 +269,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 29. The week before a review
 **Format:** Preparation | **Length:** 30s  
-**Hook (first 3 seconds):** “If your child's EHCP review is coming up, are you starting from a blank page?”
+**Hook (first 3 seconds):** “EHCP review coming up? Start with what you've actually noticed, not a blank page.”
 
 “Look back at what you’ve actually written. Pull out the dates, the things that keep coming up, what seems to help, and the questions you still have. Don’t feel you need to turn every note into a conclusion. Jotla can help you find your records; you decide what’s relevant to bring to the conversation.”
 
@@ -277,7 +277,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 30. You noticed something small
 **Format:** Reflective | **Length:** 20s  
-**Hook (first 3 seconds):** “If you're a SEND parent and you notice a small change, do you write it down?”
+**Hook (first 3 seconds):** “Noticed a small change in your child with SEND? You don't have to explain it yet.”
 
 “Even if you’re not sure it matters yet. You don’t have to explain it or work out why it happened. Just write what you saw and the date. You can decide later whether it’s part of a bigger picture. That’s the idea behind keeping a simple record.”
 
@@ -287,7 +287,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 31. Three taps, one note
 **Format:** App demonstration | **Length:** 20s  
-**Hook (first 3 seconds):** “If you're a SEND parent, here's what a quick Jotla note can look like.”
+**Hook (first 3 seconds):** “SEND parents, here's what a quick Jotla note can look like.”
 
 “Open Jotla, choose the relevant area, and add a few words about what you noticed. The date is kept with the entry, so you can come back to it later. It doesn’t need to be a long diary entry. Just enough detail for you to understand what you meant.”
 
@@ -295,7 +295,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 32. Find the note again
 **Format:** App demonstration | **Length:** 20s  
-**Hook (first 3 seconds):** “If you keep records about your autistic child's day, here's how to find a note again.”
+**Hook (first 3 seconds):** “Keeping notes about your autistic child's day? Here's how search can help you find one.”
 
 “Here’s an example. Search for a word you remember using, and you can find the note you’re looking for. That’s much easier than scrolling through a phone full of unrelated reminders. Jotla includes search for your records.”
 
@@ -303,7 +303,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 33. The month at a glance
 **Format:** Screen-led | **Length:** 20–25s  
-**Hook (first 3 seconds):** “SEND parents, want to see your notes across a month rather than one day at a time?”
+**Hook (first 3 seconds):** “Want to look back over a month of notes about your child's SEND needs?”
 
 “Jotla has a month view, so you can look back across the dates you’ve recorded. It won’t tell you what a pattern means. It simply gives you a way to review the notes you made and decide what stands out to you.”
 
@@ -311,7 +311,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 34. Logging a win
 **Format:** App demonstration | **Length:** 20s  
-**Hook (first 3 seconds):** “If your child has SEND, here's an example of a small win you might want to remember.”
+**Hook (first 3 seconds):** “A win for a child with SEND doesn't have to be a huge milestone.”
 
 “Let’s say they tried something new today. You can add a short note about what happened and keep it with the date. It doesn’t need to be a milestone or a big announcement. Sometimes it’s just something you want to remember.”
 
@@ -319,7 +319,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 35. A sleep note
 **Format:** Screen-led explainer | **Length:** 20–25s  
-**Hook (first 3 seconds):** “If sleep is difficult for your child, here's an example of a simple sleep note.”
+**Hook (first 3 seconds):** “Sleep challenges in children with SEND? Here's an example of a simple note.”
 
 “For example: woke at two, took a while to settle, back to sleep at four. That’s a simple record of what happened. Jotla has a sleep area for keeping notes like this together. Use your own words and only record what you know.”
 
@@ -327,7 +327,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 36. Food and eating notes
 **Format:** Practical demo | **Length:** 20s  
-**Hook (first 3 seconds):** “If your child has food or eating challenges, here's how a simple observation could be recorded.”
+**Hook (first 3 seconds):** “Food challenges and a child with SEND: sometimes a simple observation is enough.”
 
 “Maybe they tried something new, ate very little, or had a food they’ve been asking for. Record what happened, without turning one meal into a big conclusion. Jotla includes an area for eating notes.”
 
@@ -335,7 +335,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 37. School feedback in one place
 **Format:** App demonstration | **Length:** 25s  
-**Hook (first 3 seconds):** “SEND parents, do school updates end up scattered across messages, calls and bits of paper?”
+**Hook (first 3 seconds):** “SEND parents, are school updates scattered across messages, calls and bits of paper?”
 
 “A message here, a quick conversation at pickup, a note in the bag. If you want to keep your own record, you can add the important details to Jotla with the date. That way you have somewhere to look back when you’re preparing questions.”
 
@@ -343,7 +343,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 38. Search by the thing you remember
 **Format:** Screen-led | **Length:** 20s  
-**Hook (first 3 seconds):** “If you're keeping notes about your child's SEND support, here's how the search feature works.”
+**Hook (first 3 seconds):** “Remember the word ‘assembly’ but not the date? Here's how Jotla search works.”
 
 “Maybe it was ‘assembly’, ‘lunch’ or ‘headphones’. If you’ve used that word in a note, search can help you find it again. Jotla has a search feature for looking through your records.”
 
@@ -351,7 +351,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 39. From note to meeting list
 **Format:** Practical app use | **Length:** 30s  
-**Hook (first 3 seconds):** “If you have an EHCP or school meeting coming up, here's one way to use your notes to prepare.”
+**Hook (first 3 seconds):** “Got an EHCP or school meeting coming up? Here's one way to use your notes to prepare.”
 
 “Look back through the entries you’ve made. Choose the ones that are relevant, then write a short list of what you want to ask. The app is there to keep your records; it doesn’t decide what matters or replace professional advice. It just gives you somewhere to start.”
 
@@ -359,7 +359,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 40. What Jotla is, in 15 seconds
 **Format:** Straight product explainer | **Length:** 15–20s  
-**Hook (first 3 seconds):** “Not sure what Jotla is? If you're a SEND parent, here's the 15-second explanation.”
+**Hook (first 3 seconds):** “SEND parents, here's what Jotla actually is, in about 15 seconds.”
 
 “It’s an Android app for parents who want to keep notes about their child’s day. You can record things like sleep, eating, school feedback, incidents and wins, then look back at your entries. It’s a simple place to keep those observations together.”
 
@@ -369,7 +369,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 41. The wins nobody else saw
 **Format:** Reflective | **Length:** 25s  
-**Hook (first 3 seconds):** “Parents of autistic children: do you celebrate the wins that other people might not even notice?”
+**Hook (first 3 seconds):** “Parents of autistic children, do you celebrate the wins other people might not notice?”
 
 “Getting through a busy shop. Trying again after something felt difficult. Asking for a break. It might look small from the outside, but you know what it took. If you want to remember those moments, make a note. Jotla has a Wins area for exactly that kind of record.”
 
@@ -377,7 +377,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 42. You can be proud and exhausted
 **Format:** Honest emotional moment | **Length:** 25s  
-**Hook (first 3 seconds):** “If you're parenting a child with SEND, can you be proud and exhausted at the same time?”
+**Hook (first 3 seconds):** “Being a parent to a child with SEND can mean feeling proud and exhausted at once.”
 
 “Those two things can both be true. A hard day doesn’t cancel out the good moments, and a good moment doesn’t mean everything is suddenly easy. If you’re keeping a record, let it reflect the whole day. Jotla gives you a place for different kinds of notes.”
 
@@ -385,7 +385,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 43. The thing that helped
 **Format:** Community-minded | **Length:** 25s  
-**Hook (first 3 seconds):** “SEND parents, when something helps your child, do you remember to note what it was?”
+**Hook (first 3 seconds):** “When something helps your child with SEND, do you remember to note what it was?”
 
 “Maybe it was extra time, a quieter corner, a visual reminder, or simply knowing the plan. Write down what you noticed and when. You can look back later and decide whether it’s something worth discussing with the people supporting your child. Jotla can keep those observations together.”
 
@@ -393,7 +393,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 44. Not a perfect diary
 **Format:** Reassuring | **Length:** 20s  
-**Hook (first 3 seconds):** “If you're a SEND parent, this isn't about keeping a perfect diary.”
+**Hook (first 3 seconds):** “This is for SEND parents who feel guilty about not keeping a perfect diary.”
 
 “Some days you’ll write a few lines. Some days you won’t write anything. That’s real life. If you do want to keep a record, it should fit around your family, not become another thing to feel guilty about. Jotla is for quick everyday notes.”
 
@@ -401,7 +401,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 45. A record is not a judgement
 **Format:** Respectful explainer | **Length:** 25–30s  
-**Hook (first 3 seconds):** “If your child is autistic or has ADHD, recording an observation isn't the same as judging them.”
+**Hook (first 3 seconds):** “Autism or ADHD: recording an observation isn't the same as judging your child.”
 
 “It means you noticed something and want to remember it. Try describing what happened, rather than using labels. ‘Covered ears when the room got loud’ tells you more than ‘bad behaviour’. Keep it respectful, specific and in context. Jotla can hold those observations.”
 
@@ -409,7 +409,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 46. The question you forgot to ask
 **Format:** Everyday moment | **Length:** 25s  
-**Hook (first 3 seconds):** “If you've ever left an EHCP or school meeting and remembered the question afterwards, this is for you.”
+**Hook (first 3 seconds):** “Ever left an EHCP meeting and remembered the question on the way home?”
 
 “It happens. One way to prepare is to keep a running list of things you want to understand, alongside the notes you’ve made during the week. You can then choose what’s most important before the next conversation. Jotla can keep the observations; your meeting questions can be written wherever works for you.”
 
@@ -417,7 +417,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 47. There is no one SEND experience
 **Format:** Inclusive direct-to-camera | **Length:** 30s  
-**Hook (first 3 seconds):** “There's no single SEND experience, and your child's story deserves to be recorded in your words.”
+**Hook (first 3 seconds):** “There isn't one SEND experience. Your child's story is their own.”
 
 “Different children, different needs, different days. So a useful record should be in your words, about what you actually notice. Don’t compare your child’s day with somebody else’s. Jotla is simply a place to keep your own notes and look back at them.”
 
@@ -427,7 +427,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 48. The “I’ll remember that” moment
 **Format:** Light humour | **Length:** 20s  
-**Hook (first 3 seconds):** “SEND parents, how often do you say 'I'll remember that' and then the day gets busy?”
+**Hook (first 3 seconds):** “SEND parents, how often do you say ‘I'll remember that’ and then the day gets busy?”
 
 “Then the next thing happens, someone needs a snack, the phone rings, and it’s gone. If it’s something you want to keep, write it down while you can. A quick note is better than trusting your memory to behave perfectly. Jotla is made for keeping those day-to-day notes.”
 
@@ -435,7 +435,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 49. The three different notebooks
 **Format:** Humorous mini-scene | **Length:** 25s  
-**Hook (first 3 seconds):** “If you're a SEND parent, how many different notebooks are you using to keep track of things?”
+**Hook (first 3 seconds):** “Three notebooks, a phone full of notes, and still can't find the school update? SEND parents…”
 
 “Sometimes keeping everything in different places makes it harder to look back. If you want one place for your child’s day-to-day notes, Jotla brings those records together in an app. No dramatic transformation. Just one less place to search.”
 
@@ -443,7 +443,7 @@ Each script is designed for roughly 20–40 seconds. Adapt the wording to the pe
 
 ## 50. Pass it on without pressure
 **Format:** Gentle close | **Length:** 20–25s  
-**Hook (first 3 seconds):** “If you know a parent of an autistic child or a child with SEND, this app may be worth passing on.”
+**Hook (first 3 seconds):** “Know a parent of an autistic child or a child with SEND? This might be useful to pass on.”
 
 “Jotla is an Android app for recording everyday notes about a child’s day: things like sleep, eating, school feedback, incidents and wins. You can look back at what you’ve written when you need to. Have a look on Google Play and see whether it suits the way you like to keep records.”
 
